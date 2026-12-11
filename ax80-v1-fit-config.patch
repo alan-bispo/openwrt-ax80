@@ -1,0 +1,12 @@
+diff --git a/target/linux/mediatek/image/filogic.mk b/target/linux/mediatek/image/filogic.mk
+index 1696036..ef1a675 100644
+--- a/target/linux/mediatek/image/filogic.mk
++++ b/target/linux/mediatek/image/filogic.mk
+@@ -3185,6 +3185,7 @@ define Device/tplink_archer-ax80-v1
+   DEVICE_VARIANT := v1
+   DEVICE_DTS := mt7986a-tplink-archer-ax80-v1
+   DEVICE_DTS_DIR := ../dts
++  DEVICE_DTS_CONFIG := config-ax80_v1
+   DEVICE_PACKAGES := kmod-leds-lp5523 kmod-usb3 kmod-mt7915e kmod-mt7986-firmware mt7986-wo-firmware
+   UBINIZE_OPTS := -E 5
+   BLOCKSIZE := 128k
